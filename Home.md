@@ -1,0 +1,1 @@
+Willkommen zum ASS Wiki!
